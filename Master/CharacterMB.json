@@ -7173,5 +7173,57 @@
         "RequireFragmentCount": 60,
         "EndTimeFixJST": "2100-12-31 23:59:59",
         "StartTimeFixJST": "2026-11-16 15:00:00"
+    },
+    {
+        "Id": 158,
+        "IsIgnore": null,
+        "Memo": "冬ティリー",
+        "ActiveSkillIds": [
+            158001,
+            158002
+        ],
+        "BaseParameterCoefficient": {
+            "Energy": 82,
+            "Health": 64,
+            "Intelligence": 97,
+            "Muscle": 84
+        },
+        "BaseParameterGrossCoefficient": 327,
+        "CharacterType": 2,
+        "ElementType": 2,
+        "InitialBattleParameter": {
+            "AttackPower": -2,
+            "Avoidance": 1,
+            "Critical": 0,
+            "CriticalDamageEnhance": 0,
+            "CriticalResist": 0,
+            "DamageEnhance": 0,
+            "DamageReflect": 0,
+            "DebuffHit": 0,
+            "DebuffResist": 0,
+            "Defense": 10,
+            "DefensePenetration": 0,
+            "Hit": 0,
+            "HP": -3,
+            "HpDrain": 0,
+            "MagicCriticalDamageRelax": 0,
+            "MagicDamageRelax": 4,
+            "PhysicalCriticalDamageRelax": 0,
+            "PhysicalDamageRelax": 0,
+            "Speed": 3414
+        },
+        "ItemRarityFlags": 64,
+        "JobFlags": 4,
+        "Name2Key": "[CharacterSubName158]",
+        "NameKey": "[CharacterName158]",
+        "NormalSkillId": 102,
+        "PassiveSkillIds": [
+            158003,
+            158004
+        ],
+        "RarityFlags": 8,
+        "RequireFragmentCount": 60,
+        "EndTimeFixJST": "2100-12-31 23:59:59",
+        "StartTimeFixJST": "2026-11-30 15:00:00"
     }
 ]

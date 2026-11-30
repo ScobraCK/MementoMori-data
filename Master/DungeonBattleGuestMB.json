@@ -814,18 +814,18 @@
         "IsIgnore": null,
         "Memo": "冬ソルティーナ",
         "CharacterId": 107,
-        "IsPickup": false,
-        "EndTimeFixJST": "2100-12-31 23:59:59",
-        "StartTimeFixJST": "2100-12-31 23:59:59"
+        "IsPickup": true,
+        "EndTimeFixJST": "2026-12-14 14:29:59",
+        "StartTimeFixJST": "2026-11-30 14:30:00"
     },
     {
         "Id": 92,
         "IsIgnore": null,
         "Memo": "冬ルナリンド",
         "CharacterId": 108,
-        "IsPickup": false,
-        "EndTimeFixJST": "2100-12-31 23:59:59",
-        "StartTimeFixJST": "2100-12-31 23:59:59"
+        "IsPickup": true,
+        "EndTimeFixJST": "2026-12-14 14:29:59",
+        "StartTimeFixJST": "2026-11-30 14:30:00"
     },
     {
         "Id": 93,
@@ -1120,9 +1120,9 @@
         "IsIgnore": null,
         "Memo": "リリー",
         "CharacterId": 141,
-        "IsPickup": true,
-        "EndTimeFixJST": "2026-11-24 14:29:59",
-        "StartTimeFixJST": "2026-11-09 14:30:00"
+        "IsPickup": false,
+        "EndTimeFixJST": "2100-12-31 23:59:59",
+        "StartTimeFixJST": "2100-12-31 23:59:59"
     },
     {
         "Id": 126,
@@ -1240,5 +1240,14 @@
         "IsPickup": true,
         "EndTimeFixJST": "2026-11-30 14:29:59",
         "StartTimeFixJST": "2026-11-16 14:30:00"
+    },
+    {
+        "Id": 139,
+        "IsIgnore": null,
+        "Memo": "冬ティリー",
+        "CharacterId": 158,
+        "IsPickup": true,
+        "EndTimeFixJST": "2026-12-25 14:29:59",
+        "StartTimeFixJST": "2026-11-30 14:30:00"
     }
 ]

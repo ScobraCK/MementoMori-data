@@ -784,6 +784,22 @@
         "ImageCharacterId": 0
     },
     {
+        "Id": 45,
+        "IsIgnore": null,
+        "Memo": "進化_アルカナ解放後",
+        "HelpId": 1811,
+        "ImageItem1": null,
+        "ImageItem2": null,
+        "ImagePositionFormatType": 0,
+        "PageInfo": [
+            {
+                "ImageId": 17,
+                "MainTextKey": "[TutorialDescriptionMainText17]"
+            }
+        ],
+        "ImageCharacterId": 0
+    },
+    {
         "Id": 1001,
         "IsIgnore": null,
         "Memo": "ギルドバトル③",
@@ -933,6 +949,30 @@
             "ItemCount": 0,
             "ItemId": 1510,
             "ItemType": 16
+        },
+        "ImagePositionFormatType": 1,
+        "PageInfo": [
+            {
+                "ImageId": 36,
+                "MainTextKey": "[TutorialDescriptionMainText36]"
+            }
+        ],
+        "ImageCharacterId": 0
+    },
+    {
+        "Id": 3015,
+        "IsIgnore": null,
+        "Memo": "時空の洞窟_イベント_冬ティリー",
+        "HelpId": 4010,
+        "ImageItem1": {
+            "ItemCount": 0,
+            "ItemId": 48,
+            "ItemType": 50
+        },
+        "ImageItem2": {
+            "ItemCount": 0,
+            "ItemId": 28,
+            "ItemType": 17
         },
         "ImagePositionFormatType": 1,
         "PageInfo": [
