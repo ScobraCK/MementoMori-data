@@ -8190,10 +8190,12 @@
     {
         "Id": 213,
         "IsIgnore": null,
-        "Memo": "冬ティリー+冬ソルティーナ+冬ルナリンド+仮",
+        "Memo": "冬ティリー+冬マーリン+冬ステラ+冬ソルティーナ+冬ルナリンド",
         "CharacterIdList": [
             158,
+            131,
             107,
+            132,
             108,
             5,
             6,
@@ -8222,7 +8224,9 @@
         "IsResetSelectedCharacter": false,
         "NewCharacterIdList": [
             158,
+            131,
             107,
+            132,
             108
         ],
         "OrderNumber": 213,
@@ -8232,9 +8236,11 @@
     {
         "Id": 214,
         "IsIgnore": null,
-        "Memo": "冬ティリー+仮",
+        "Memo": "冬ティリー+冬マーリン+冬ステラ+仮",
         "CharacterIdList": [
             158,
+            131,
+            132,
             5,
             6,
             7,
@@ -8261,7 +8267,9 @@
         "GachaSelectListType": 2,
         "IsResetSelectedCharacter": false,
         "NewCharacterIdList": [
-            158
+            158,
+            131,
+            132
         ],
         "OrderNumber": 214,
         "StartTimeFixJST": "2026-12-14 16:30:00",
