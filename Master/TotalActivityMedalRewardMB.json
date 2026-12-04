@@ -2411,6 +2411,75 @@
         "ImageId": 0
     },
     {
+        "Id": 1074,
+        "IsIgnore": null,
+        "Memo": "デイリーミッション1_第5回目魔女の書庫整理",
+        "MissionGroupType": 1000,
+        "Value": 1,
+        "RequiredActivityMedalCount": 20,
+        "RewardList": [
+            {
+                "Item": {
+                    "ItemCount": 10,
+                    "ItemId": 1,
+                    "ItemType": 43
+                },
+                "RarityFlags": 0
+            }
+        ],
+        "StartTime": "2026-11-16 04:00:00",
+        "EndTime": "2026-11-26 03:59:59",
+        "SortOrder": 0,
+        "TimeServerIdList": [],
+        "ImageId": 0
+    },
+    {
+        "Id": 1075,
+        "IsIgnore": null,
+        "Memo": "デイリーミッション3_第5回目魔女の書庫整理",
+        "MissionGroupType": 1000,
+        "Value": 1,
+        "RequiredActivityMedalCount": 60,
+        "RewardList": [
+            {
+                "Item": {
+                    "ItemCount": 10,
+                    "ItemId": 1,
+                    "ItemType": 43
+                },
+                "RarityFlags": 0
+            }
+        ],
+        "StartTime": "2026-11-16 04:00:00",
+        "EndTime": "2026-11-26 03:59:59",
+        "SortOrder": 0,
+        "TimeServerIdList": [],
+        "ImageId": 0
+    },
+    {
+        "Id": 1076,
+        "IsIgnore": null,
+        "Memo": "デイリーミッション5_第5回目魔女の書庫整理",
+        "MissionGroupType": 1000,
+        "Value": 1,
+        "RequiredActivityMedalCount": 100,
+        "RewardList": [
+            {
+                "Item": {
+                    "ItemCount": 15,
+                    "ItemId": 1,
+                    "ItemType": 43
+                },
+                "RarityFlags": 0
+            }
+        ],
+        "StartTime": "2026-11-16 04:00:00",
+        "EndTime": "2026-11-26 03:59:59",
+        "SortOrder": 0,
+        "TimeServerIdList": [],
+        "ImageId": 0
+    },
+    {
         "Id": 1077,
         "IsIgnore": null,
         "Memo": "4周年_ラッキーチャンスミッション1",
@@ -4292,6 +4361,75 @@
         ],
         "StartTime": "2026-10-29 04:00:00",
         "EndTime": "2026-11-08 03:59:59",
+        "SortOrder": 0,
+        "TimeServerIdList": null,
+        "ImageId": 0
+    },
+    {
+        "Id": 10801,
+        "IsIgnore": null,
+        "Memo": "イベント_デイリーミッション1_冬ティリー",
+        "MissionGroupType": 1000,
+        "Value": 0,
+        "RequiredActivityMedalCount": 20,
+        "RewardList": [
+            {
+                "Item": {
+                    "ItemCount": 5,
+                    "ItemId": 48,
+                    "ItemType": 50
+                },
+                "RarityFlags": 0
+            }
+        ],
+        "StartTime": "2026-11-30 04:00:00",
+        "EndTime": "2026-12-10 03:59:59",
+        "SortOrder": 0,
+        "TimeServerIdList": null,
+        "ImageId": 0
+    },
+    {
+        "Id": 10802,
+        "IsIgnore": null,
+        "Memo": "イベント_デイリーミッション3_冬ティリー",
+        "MissionGroupType": 1000,
+        "Value": 0,
+        "RequiredActivityMedalCount": 60,
+        "RewardList": [
+            {
+                "Item": {
+                    "ItemCount": 5,
+                    "ItemId": 48,
+                    "ItemType": 50
+                },
+                "RarityFlags": 0
+            }
+        ],
+        "StartTime": "2026-11-30 04:00:00",
+        "EndTime": "2026-12-10 03:59:59",
+        "SortOrder": 0,
+        "TimeServerIdList": null,
+        "ImageId": 0
+    },
+    {
+        "Id": 10803,
+        "IsIgnore": null,
+        "Memo": "イベント_デイリーミッション5_冬ティリー",
+        "MissionGroupType": 1000,
+        "Value": 0,
+        "RequiredActivityMedalCount": 100,
+        "RewardList": [
+            {
+                "Item": {
+                    "ItemCount": 10,
+                    "ItemId": 48,
+                    "ItemType": 50
+                },
+                "RarityFlags": 0
+            }
+        ],
+        "StartTime": "2026-11-30 04:00:00",
+        "EndTime": "2026-12-10 03:59:59",
         "SortOrder": 0,
         "TimeServerIdList": null,
         "ImageId": 0

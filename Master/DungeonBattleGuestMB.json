@@ -814,18 +814,18 @@
         "IsIgnore": null,
         "Memo": "冬ソルティーナ",
         "CharacterId": 107,
-        "IsPickup": false,
-        "EndTimeFixJST": "2100-12-31 23:59:59",
-        "StartTimeFixJST": "2100-12-31 23:59:59"
+        "IsPickup": true,
+        "EndTimeFixJST": "2026-12-14 14:29:59",
+        "StartTimeFixJST": "2026-11-30 14:30:00"
     },
     {
         "Id": 92,
         "IsIgnore": null,
         "Memo": "冬ルナリンド",
         "CharacterId": 108,
-        "IsPickup": false,
-        "EndTimeFixJST": "2100-12-31 23:59:59",
-        "StartTimeFixJST": "2100-12-31 23:59:59"
+        "IsPickup": true,
+        "EndTimeFixJST": "2026-12-14 14:29:59",
+        "StartTimeFixJST": "2026-11-30 14:30:00"
     },
     {
         "Id": 93,
@@ -976,9 +976,9 @@
         "IsIgnore": null,
         "Memo": "カーミラ",
         "CharacterId": 125,
-        "IsPickup": false,
-        "EndTimeFixJST": "2100-12-31 23:59:59",
-        "StartTimeFixJST": "2100-12-31 23:59:59"
+        "IsPickup": true,
+        "EndTimeFixJST": "2026-12-07 14:29:59",
+        "StartTimeFixJST": "2026-11-24 14:30:00"
     },
     {
         "Id": 110,
@@ -1003,18 +1003,18 @@
         "IsIgnore": null,
         "Memo": "宝物フェンリル",
         "CharacterId": 83,
-        "IsPickup": true,
-        "EndTimeFixJST": "2026-10-29 14:29:59",
-        "StartTimeFixJST": "2026-10-15 14:30:00"
+        "IsPickup": false,
+        "EndTimeFixJST": "2100-12-31 23:59:59",
+        "StartTimeFixJST": "2100-12-31 23:59:59"
     },
     {
         "Id": 113,
         "IsIgnore": null,
         "Memo": "宝物ケルベロス",
         "CharacterId": 129,
-        "IsPickup": true,
-        "EndTimeFixJST": "2026-11-09 14:29:59",
-        "StartTimeFixJST": "2026-10-22 14:30:00"
+        "IsPickup": false,
+        "EndTimeFixJST": "2100-12-31 23:59:59",
+        "StartTimeFixJST": "2100-12-31 23:59:59"
     },
     {
         "Id": 114,
@@ -1030,18 +1030,18 @@
         "IsIgnore": null,
         "Memo": "冬マーリン",
         "CharacterId": 131,
-        "IsPickup": false,
-        "EndTimeFixJST": "2100-12-31 23:59:59",
-        "StartTimeFixJST": "2100-12-31 23:59:59"
+        "IsPickup": true,
+        "EndTimeFixJST": "2026-12-21 14:29:59",
+        "StartTimeFixJST": "2026-12-07 14:30:00"
     },
     {
         "Id": 116,
         "IsIgnore": null,
         "Memo": "冬ステラ",
         "CharacterId": 132,
-        "IsPickup": false,
-        "EndTimeFixJST": "2100-12-31 23:59:59",
-        "StartTimeFixJST": "2100-12-31 23:59:59"
+        "IsPickup": true,
+        "EndTimeFixJST": "2026-12-21 14:29:59",
+        "StartTimeFixJST": "2026-12-07 14:30:00"
     },
     {
         "Id": 117,
@@ -1111,9 +1111,9 @@
         "IsIgnore": null,
         "Memo": "面影フィアー",
         "CharacterId": 134,
-        "IsPickup": true,
-        "EndTimeFixJST": "2026-11-16 14:29:59",
-        "StartTimeFixJST": "2026-10-29 14:30:00"
+        "IsPickup": false,
+        "EndTimeFixJST": "2100-12-31 23:59:59",
+        "StartTimeFixJST": "2100-12-31 23:59:59"
     },
     {
         "Id": 125,
@@ -1219,17 +1219,35 @@
         "IsIgnore": null,
         "Memo": "守護アレクサンドラ",
         "CharacterId": 155,
-        "IsPickup": true,
-        "EndTimeFixJST": "2026-11-16 14:29:59",
-        "StartTimeFixJST": "2026-10-15 14:30:00"
+        "IsPickup": false,
+        "EndTimeFixJST": "2100-12-31 23:59:59",
+        "StartTimeFixJST": "2100-12-31 23:59:59"
     },
     {
         "Id": 137,
         "IsIgnore": null,
         "Memo": "眷属エルフリンデ",
         "CharacterId": 156,
+        "IsPickup": false,
+        "EndTimeFixJST": "2100-12-31 23:59:59",
+        "StartTimeFixJST": "2100-12-31 23:59:59"
+    },
+    {
+        "Id": 138,
+        "IsIgnore": null,
+        "Memo": "ラミス",
+        "CharacterId": 157,
+        "IsPickup": false,
+        "EndTimeFixJST": "2100-12-31 23:59:59",
+        "StartTimeFixJST": "2100-12-31 23:59:59"
+    },
+    {
+        "Id": 139,
+        "IsIgnore": null,
+        "Memo": "冬ティリー",
+        "CharacterId": 158,
         "IsPickup": true,
-        "EndTimeFixJST": "2026-11-30 14:29:59",
-        "StartTimeFixJST": "2026-10-29 14:30:00"
+        "EndTimeFixJST": "2026-12-25 14:29:59",
+        "StartTimeFixJST": "2026-11-30 14:30:00"
     }
 ]
