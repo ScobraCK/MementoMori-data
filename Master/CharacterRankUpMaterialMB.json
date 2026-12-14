@@ -406,5 +406,169 @@
         "RankFlags": 262144,
         "RankUpResultRarityFlags": 524288,
         "UpType": 2
+    },
+    {
+        "Id": 301,
+        "IsIgnore": null,
+        "Memo": "灯SRtoSR+",
+        "ElementClassification": 3,
+        "MaterialRankFlags": 0,
+        "MaterialRankSecondFlags": 0,
+        "MaterialRankItem": {
+            "ItemCount": 60,
+            "ItemId": 1,
+            "ItemType": 53
+        },
+        "RankFlags": 8,
+        "RankUpResultRarityFlags": 16,
+        "UpType": 4
+    },
+    {
+        "Id": 302,
+        "IsIgnore": null,
+        "Memo": "灯SR+toSSR",
+        "ElementClassification": 3,
+        "MaterialRankFlags": 16,
+        "MaterialRankSecondFlags": 16,
+        "MaterialRankItem": null,
+        "RankFlags": 16,
+        "RankUpResultRarityFlags": 32,
+        "UpType": 3
+    },
+    {
+        "Id": 303,
+        "IsIgnore": null,
+        "Memo": "灯SSRtoSSR+",
+        "ElementClassification": 3,
+        "MaterialRankFlags": 0,
+        "MaterialRankSecondFlags": 0,
+        "MaterialRankItem": {
+            "ItemCount": 120,
+            "ItemId": 1,
+            "ItemType": 53
+        },
+        "RankFlags": 32,
+        "RankUpResultRarityFlags": 64,
+        "UpType": 4
+    },
+    {
+        "Id": 304,
+        "IsIgnore": null,
+        "Memo": "灯SSR+toUR",
+        "ElementClassification": 3,
+        "MaterialRankFlags": 64,
+        "MaterialRankSecondFlags": 0,
+        "MaterialRankItem": null,
+        "RankFlags": 64,
+        "RankUpResultRarityFlags": 128,
+        "UpType": 3
+    },
+    {
+        "Id": 305,
+        "IsIgnore": null,
+        "Memo": "灯URtoUR+",
+        "ElementClassification": 3,
+        "MaterialRankFlags": 64,
+        "MaterialRankSecondFlags": 0,
+        "MaterialRankItem": null,
+        "RankFlags": 128,
+        "RankUpResultRarityFlags": 256,
+        "UpType": 3
+    },
+    {
+        "Id": 306,
+        "IsIgnore": null,
+        "Memo": "灯UR+toLR",
+        "ElementClassification": 3,
+        "MaterialRankFlags": 0,
+        "MaterialRankSecondFlags": 0,
+        "MaterialRankItem": {
+            "ItemCount": 240,
+            "ItemId": 1,
+            "ItemType": 53
+        },
+        "RankFlags": 256,
+        "RankUpResultRarityFlags": 512,
+        "UpType": 4
+    },
+    {
+        "Id": 307,
+        "IsIgnore": null,
+        "Memo": "灯LRtoLR+",
+        "ElementClassification": 3,
+        "MaterialRankFlags": 0,
+        "MaterialRankSecondFlags": 0,
+        "MaterialRankItem": {
+            "ItemCount": 120,
+            "ItemId": 1,
+            "ItemType": 53
+        },
+        "RankFlags": 512,
+        "RankUpResultRarityFlags": 1024,
+        "UpType": 4
+    },
+    {
+        "Id": 308,
+        "IsIgnore": null,
+        "Memo": "灯LR+toLR+2",
+        "ElementClassification": 3,
+        "MaterialRankFlags": 0,
+        "MaterialRankSecondFlags": 0,
+        "MaterialRankItem": {
+            "ItemCount": 120,
+            "ItemId": 1,
+            "ItemType": 53
+        },
+        "RankFlags": 1024,
+        "RankUpResultRarityFlags": 2048,
+        "UpType": 4
+    },
+    {
+        "Id": 309,
+        "IsIgnore": null,
+        "Memo": "灯LR+2toLR+3",
+        "ElementClassification": 3,
+        "MaterialRankFlags": 0,
+        "MaterialRankSecondFlags": 0,
+        "MaterialRankItem": {
+            "ItemCount": 120,
+            "ItemId": 1,
+            "ItemType": 53
+        },
+        "RankFlags": 2048,
+        "RankUpResultRarityFlags": 4096,
+        "UpType": 4
+    },
+    {
+        "Id": 310,
+        "IsIgnore": null,
+        "Memo": "灯LR+3toLR+4",
+        "ElementClassification": 3,
+        "MaterialRankFlags": 0,
+        "MaterialRankSecondFlags": 0,
+        "MaterialRankItem": {
+            "ItemCount": 120,
+            "ItemId": 1,
+            "ItemType": 53
+        },
+        "RankFlags": 4096,
+        "RankUpResultRarityFlags": 8192,
+        "UpType": 4
+    },
+    {
+        "Id": 311,
+        "IsIgnore": null,
+        "Memo": "灯LR+4toLR+5",
+        "ElementClassification": 3,
+        "MaterialRankFlags": 0,
+        "MaterialRankSecondFlags": 0,
+        "MaterialRankItem": {
+            "ItemCount": 240,
+            "ItemId": 1,
+            "ItemType": 53
+        },
+        "RankFlags": 8192,
+        "RankUpResultRarityFlags": 16384,
+        "UpType": 4
     }
 ]
