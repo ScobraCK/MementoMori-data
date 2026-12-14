@@ -815,6 +815,27 @@
         "DisplayDeviceTypes": null
     },
     {
+        "Id": 2010,
+        "IsIgnore": null,
+        "Memo": "キャラ画面 - 進化タブ - 心片回帰DLG（アイテム一括使用時心片回帰解放後）",
+        "HelpPartInfoList": [
+            {
+                "HeadLine": "[HelpHeadLine2010]",
+                "MainTextList": [
+                    {
+                        "MainText": "[HelpMainText2010]"
+                    }
+                ],
+                "HelpParameterType": 0
+            }
+        ],
+        "HelpTitle": "[HelpTitleKey]",
+        "IsDisplayed": true,
+        "TutorialDescriptionId": 0,
+        "DialogType": 1,
+        "DisplayDeviceTypes": null
+    },
+    {
         "Id": 2100,
         "IsIgnore": null,
         "Memo": "キャラ画面 - 進化タブ - リリースDLG",
@@ -944,6 +965,9 @@
                     },
                     {
                         "MainText": "[HelpMainText_Skill_DecreasedDamageTaken]"
+                    },
+                    {
+                        "MainText": "[HelpMainText_Skill_ReceiveElementBonusDown]"
                     },
                     {
                         "MainText": "[HelpMainText_Skill_IncreasedIncomingHealingPotency]"
@@ -2846,6 +2870,27 @@
         "DisplayDeviceTypes": null
     },
     {
+        "Id": 7600,
+        "IsIgnore": null,
+        "Memo": "灯影ガチャ",
+        "HelpPartInfoList": [
+            {
+                "HeadLine": "[HelpHeadLine7600]",
+                "MainTextList": [
+                    {
+                        "MainText": "[HelpMainText7600]"
+                    }
+                ],
+                "HelpParameterType": 0
+            }
+        ],
+        "HelpTitle": "[HelpTitleKey]",
+        "IsDisplayed": true,
+        "TutorialDescriptionId": 41,
+        "DialogType": 1,
+        "DisplayDeviceTypes": null
+    },
+    {
         "Id": 7800,
         "IsIgnore": null,
         "Memo": "団結ミッション_メイン",
@@ -2876,6 +2921,69 @@
                 "MainTextList": [
                     {
                         "MainText": "[HelpMainText7810]"
+                    }
+                ],
+                "HelpParameterType": 0
+            }
+        ],
+        "HelpTitle": "[HelpTitleKey]",
+        "IsDisplayed": true,
+        "TutorialDescriptionId": 0,
+        "DialogType": 1,
+        "DisplayDeviceTypes": null
+    },
+    {
+        "Id": 7900,
+        "IsIgnore": null,
+        "Memo": "夜明けの灯ガチャ",
+        "HelpPartInfoList": [
+            {
+                "HeadLine": "[HelpHeadLine7900]",
+                "MainTextList": [
+                    {
+                        "MainText": "[HelpMainText7900]"
+                    }
+                ],
+                "HelpParameterType": 0
+            }
+        ],
+        "HelpTitle": "[HelpTitleKey]",
+        "IsDisplayed": true,
+        "TutorialDescriptionId": 44,
+        "DialogType": 1,
+        "DisplayDeviceTypes": null
+    },
+    {
+        "Id": 7910,
+        "IsIgnore": null,
+        "Memo": "夜明けの灯ガチャ_細片交換",
+        "HelpPartInfoList": [
+            {
+                "HeadLine": "[HelpHeadLine7910]",
+                "MainTextList": [
+                    {
+                        "MainText": "[HelpMainText7910]"
+                    }
+                ],
+                "HelpParameterType": 0
+            }
+        ],
+        "HelpTitle": "[HelpTitleKey]",
+        "IsDisplayed": true,
+        "TutorialDescriptionId": 0,
+        "DialogType": 1,
+        "DisplayDeviceTypes": null
+    },
+    {
+        "Id": 8000,
+        "IsIgnore": null,
+        "Memo": "種火収集特典",
+        "HelpPartInfoList": [
+            {
+                "HeadLine": "[HelpHeadLine8000]",
+                "MainTextList": [
+                    {
+                        "MainText": "[HelpMainText8000]"
                     }
                 ],
                 "HelpParameterType": 0

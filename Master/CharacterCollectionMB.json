@@ -1370,14 +1370,27 @@
     {
         "Id": 105,
         "IsIgnore": null,
-        "Memo": "アクルックスの幸福(冬ティリー,？)",
+        "Memo": "アクルックスの幸福(冬ティリー,冬ルスティカ)",
         "NameKey": "[CharacterCollectionName105]",
         "RequiredCharacterIds": [
             158,
-            0
+            159
         ],
         "RequiredPartyLv": 0,
         "EndTimeFixJST": "2100-01-01 00:00:00",
         "StartTimeFixJST": "2026-11-30 00:00:00"
+    },
+    {
+        "Id": 111,
+        "IsIgnore": null,
+        "Memo": "ポルックスの新星(ソルティーナ,？)",
+        "NameKey": "[CharacterCollectionName111]",
+        "RequiredCharacterIds": [
+            5,
+            0
+        ],
+        "RequiredPartyLv": 0,
+        "EndTimeFixJST": "2100-01-01 00:00:00",
+        "StartTimeFixJST": "2026-12-14 00:00:00"
     }
 ]

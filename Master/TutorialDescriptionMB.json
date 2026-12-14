@@ -760,6 +760,22 @@
         "ImageCharacterId": 0
     },
     {
+        "Id": 41,
+        "IsIgnore": null,
+        "Memo": "灯影ガチャ",
+        "HelpId": 0,
+        "ImageItem1": null,
+        "ImageItem2": null,
+        "ImagePositionFormatType": 0,
+        "PageInfo": [
+            {
+                "ImageId": 66,
+                "MainTextKey": "[TutorialDescriptionMainText66]"
+            }
+        ],
+        "ImageCharacterId": 0
+    },
+    {
         "Id": 43,
         "IsIgnore": null,
         "Memo": "団結ミッション",
@@ -779,6 +795,22 @@
             {
                 "ImageId": 65,
                 "MainTextKey": "[TutorialDescriptionMainText65]"
+            }
+        ],
+        "ImageCharacterId": 0
+    },
+    {
+        "Id": 44,
+        "IsIgnore": null,
+        "Memo": "夜明けの灯ガチャ",
+        "HelpId": 0,
+        "ImageItem1": null,
+        "ImageItem2": null,
+        "ImagePositionFormatType": 0,
+        "PageInfo": [
+            {
+                "ImageId": 67,
+                "MainTextKey": "[TutorialDescriptionMainText67]"
             }
         ],
         "ImageCharacterId": 0
@@ -984,30 +1016,6 @@
         "ImageCharacterId": 0
     },
     {
-        "Id": 4002,
-        "IsIgnore": null,
-        "Memo": "ギルドレイド_イベント_エレイン",
-        "HelpId": 5010,
-        "ImageItem1": {
-            "ItemCount": 0,
-            "ItemId": 43,
-            "ItemType": 50
-        },
-        "ImageItem2": {
-            "ItemCount": 0,
-            "ItemId": 1400,
-            "ItemType": 16
-        },
-        "ImagePositionFormatType": 3,
-        "PageInfo": [
-            {
-                "ImageId": 39,
-                "MainTextKey": "[TutorialDescriptionMainText39]"
-            }
-        ],
-        "ImageCharacterId": 140
-    },
-    {
         "Id": 4003,
         "IsIgnore": null,
         "Memo": "ギルドレイド_イベント_聖剣アルトリア",
@@ -1030,5 +1038,29 @@
             }
         ],
         "ImageCharacterId": 154
+    },
+    {
+        "Id": 4004,
+        "IsIgnore": null,
+        "Memo": "ギルドレイド_イベント_冬ルスティカ",
+        "HelpId": 5010,
+        "ImageItem1": {
+            "ItemCount": 0,
+            "ItemId": 49,
+            "ItemType": 50
+        },
+        "ImageItem2": {
+            "ItemCount": 0,
+            "ItemId": 28,
+            "ItemType": 17
+        },
+        "ImagePositionFormatType": 3,
+        "PageInfo": [
+            {
+                "ImageId": 39,
+                "MainTextKey": "[TutorialDescriptionMainText39]"
+            }
+        ],
+        "ImageCharacterId": 159
     }
 ]

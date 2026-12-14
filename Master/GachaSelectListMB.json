@@ -8236,11 +8236,13 @@
     {
         "Id": 214,
         "IsIgnore": null,
-        "Memo": "冬ティリー+冬マーリン+冬ステラ+仮",
+        "Memo": "冬ルスティカ+冬ティリー+冬マーリン+リーベ+冬ステラ",
         "CharacterIdList": [
+            159,
             158,
             131,
             132,
+            102,
             5,
             6,
             7,
@@ -8267,20 +8269,24 @@
         "GachaSelectListType": 2,
         "IsResetSelectedCharacter": false,
         "NewCharacterIdList": [
+            159,
             158,
             131,
+            102,
             132
         ],
         "OrderNumber": 214,
-        "StartTimeFixJST": "2026-12-14 16:30:00",
+        "StartTimeFixJST": "2026-12-14 15:00:00",
         "EndTimeFixJST": "2026-12-21 14:29:59"
     },
     {
         "Id": 215,
         "IsIgnore": null,
-        "Memo": "冬ティリー+仮",
+        "Memo": "冬ルスティカ+冬ティリー+リーベ+仮",
         "CharacterIdList": [
+            159,
             158,
+            102,
             5,
             6,
             7,
@@ -8307,11 +8313,91 @@
         "GachaSelectListType": 2,
         "IsResetSelectedCharacter": false,
         "NewCharacterIdList": [
-            158
+            159,
+            158,
+            102
         ],
         "OrderNumber": 215,
         "StartTimeFixJST": "2026-12-21 14:30:00",
         "EndTimeFixJST": "2026-12-25 14:29:59"
+    },
+    {
+        "Id": 216,
+        "IsIgnore": null,
+        "Memo": "冬ルスティカ+リーベ+仮",
+        "CharacterIdList": [
+            159,
+            102,
+            5,
+            6,
+            7,
+            8,
+            10,
+            15,
+            16,
+            17,
+            18,
+            20,
+            25,
+            26,
+            27,
+            28,
+            29,
+            35,
+            36,
+            37,
+            38,
+            39,
+            41,
+            46
+        ],
+        "GachaSelectListType": 2,
+        "IsResetSelectedCharacter": false,
+        "NewCharacterIdList": [
+            159,
+            102
+        ],
+        "OrderNumber": 216,
+        "StartTimeFixJST": "2026-12-25 16:30:00",
+        "EndTimeFixJST": "2026-12-28 14:29:59"
+    },
+    {
+        "Id": 217,
+        "IsIgnore": null,
+        "Memo": "冬ルスティカ+仮",
+        "CharacterIdList": [
+            159,
+            5,
+            6,
+            7,
+            8,
+            10,
+            15,
+            16,
+            17,
+            18,
+            20,
+            25,
+            26,
+            27,
+            28,
+            29,
+            35,
+            36,
+            37,
+            38,
+            39,
+            41,
+            46
+        ],
+        "GachaSelectListType": 2,
+        "IsResetSelectedCharacter": false,
+        "NewCharacterIdList": [
+            159
+        ],
+        "OrderNumber": 217,
+        "StartTimeFixJST": "2026-12-28 14:30:00",
+        "EndTimeFixJST": "2027-01-06 14:29:59"
     },
     {
         "Id": 10000,
@@ -9433,5 +9519,19 @@
         "OrderNumber": 40003,
         "StartTimeFixJST": "2026-02-05 16:00:00",
         "EndTimeFixJST": "2100-01-01 00:00:00"
+    },
+    {
+        "Id": 51001,
+        "IsIgnore": null,
+        "Memo": "侍女モニカ（選択PUガチャ用）",
+        "CharacterIdList": [
+            142
+        ],
+        "GachaSelectListType": 6,
+        "IsResetSelectedCharacter": false,
+        "NewCharacterIdList": null,
+        "OrderNumber": 51001,
+        "StartTimeFixJST": "2026-12-14 15:00:00",
+        "EndTimeFixJST": "2027-01-28 14:29:59"
     }
 ]

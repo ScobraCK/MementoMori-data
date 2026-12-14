@@ -690,6 +690,12 @@
         "ErrorMessageType": 2
     },
     {
+        "Id": 102008,
+        "IsIgnore": null,
+        "Memo": "高速バトルチケットで高速周回できません",
+        "ErrorMessageType": 2
+    },
+    {
         "Id": 104003,
         "IsIgnore": null,
         "Memo": null,
@@ -1722,6 +1728,12 @@
         "ErrorMessageType": 2
     },
     {
+        "Id": 162049,
+        "IsIgnore": null,
+        "Memo": "一括進化の対象外のキャラが含まれています",
+        "ErrorMessageType": 2
+    },
+    {
         "Id": 172000,
         "IsIgnore": null,
         "Memo": null,
@@ -2094,6 +2106,54 @@
         "ErrorMessageType": 2
     },
     {
+        "Id": 200216,
+        "IsIgnore": null,
+        "Memo": "夜明けの灯ガチャではありません",
+        "ErrorMessageType": 2
+    },
+    {
+        "Id": 200217,
+        "IsIgnore": null,
+        "Memo": "夜明けの灯ガチャの解放条件を満たしていません",
+        "ErrorMessageType": 2
+    },
+    {
+        "Id": 200218,
+        "IsIgnore": null,
+        "Memo": "キャラの心片が選択されていません",
+        "ErrorMessageType": 2
+    },
+    {
+        "Id": 200219,
+        "IsIgnore": null,
+        "Memo": "残り交換回数がありません",
+        "ErrorMessageType": 2
+    },
+    {
+        "Id": 200220,
+        "IsIgnore": null,
+        "Memo": "交換回数が上限を超えています",
+        "ErrorMessageType": 2
+    },
+    {
+        "Id": 200221,
+        "IsIgnore": null,
+        "Memo": "交換に使用できないキャラです",
+        "ErrorMessageType": 2
+    },
+    {
+        "Id": 200222,
+        "IsIgnore": null,
+        "Memo": "交換回数の購入数が不正です",
+        "ErrorMessageType": 2
+    },
+    {
+        "Id": 200223,
+        "IsIgnore": null,
+        "Memo": "交換に使用する条件を満たしていないキャラです",
+        "ErrorMessageType": 2
+    },
+    {
         "Id": 200500,
         "IsIgnore": null,
         "Memo": null,
@@ -2121,6 +2181,12 @@
         "Id": 200504,
         "IsIgnore": null,
         "Memo": "ガチャが開催されていません",
+        "ErrorMessageType": 2
+    },
+    {
+        "Id": 200505,
+        "IsIgnore": null,
+        "Memo": "細片交換のデータが存在しません",
         "ErrorMessageType": 2
     },
     {
@@ -5682,6 +5748,30 @@
         "ErrorMessageType": 1
     },
     {
+        "Id": 591001,
+        "IsIgnore": null,
+        "Memo": "種火収集特典が解放されていません",
+        "ErrorMessageType": 2
+    },
+    {
+        "Id": 591002,
+        "IsIgnore": null,
+        "Memo": "報酬の受け取り条件を満たしていません",
+        "ErrorMessageType": 2
+    },
+    {
+        "Id": 591003,
+        "IsIgnore": null,
+        "Memo": "既に受け取り済みの報酬です",
+        "ErrorMessageType": 2
+    },
+    {
+        "Id": 591004,
+        "IsIgnore": null,
+        "Memo": "種火収集の報酬設定が不正です",
+        "ErrorMessageType": 2
+    },
+    {
         "Id": 602004,
         "IsIgnore": null,
         "Memo": null,
@@ -5805,6 +5895,18 @@
         "Id": 602027,
         "IsIgnore": null,
         "Memo": "データが不正です",
+        "ErrorMessageType": 2
+    },
+    {
+        "Id": 602028,
+        "IsIgnore": null,
+        "Memo": "心片回帰が解放されていません",
+        "ErrorMessageType": 2
+    },
+    {
+        "Id": 602029,
+        "IsIgnore": null,
+        "Memo": "心片回帰できないアイテムです",
         "ErrorMessageType": 2
     },
     {

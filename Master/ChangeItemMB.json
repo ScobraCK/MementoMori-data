@@ -12365,5 +12365,37 @@
         "ItemId": 49,
         "ItemType": 50,
         "NeedCount": 1
+    },
+    {
+        "Id": 789,
+        "IsIgnore": null,
+        "Memo": "灯属性キャラ_モニカ",
+        "ChangeItems": [
+            {
+                "ItemCount": 60,
+                "ItemId": 1,
+                "ItemType": 53
+            }
+        ],
+        "ChangeItemType": 0,
+        "ItemId": 142,
+        "ItemType": 6,
+        "NeedCount": 1
+    },
+    {
+        "Id": 790,
+        "IsIgnore": null,
+        "Memo": "細片交換回数増加チケット",
+        "ChangeItems": [
+            {
+                "ItemCount": 2,
+                "ItemId": 2,
+                "ItemType": 16
+            }
+        ],
+        "ChangeItemType": 2,
+        "ItemId": 1,
+        "ItemType": 55,
+        "NeedCount": 1
     }
 ]
