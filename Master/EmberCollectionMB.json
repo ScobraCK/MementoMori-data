@@ -1,0 +1,354 @@
+[
+    {
+        "Id": 1,
+        "IsIgnore": null,
+        "Memo": "泉更新チケ×3",
+        "Value": 15,
+        "RewardType": 1,
+        "RewardItemList": [
+            {
+                "RarityFlags": 0,
+                "Item": {
+                    "ItemCount": 3,
+                    "ItemId": 3,
+                    "ItemType": 55
+                }
+            }
+        ],
+        "ParameterRewardInfo": null,
+        "ShopProductDefaultId": 0,
+        "DisplayValue": 500
+    },
+    {
+        "Id": 2,
+        "IsIgnore": null,
+        "Memo": "ルンチケ×5",
+        "Value": 30,
+        "RewardType": 1,
+        "RewardItemList": [
+            {
+                "RarityFlags": 0,
+                "Item": {
+                    "ItemCount": 5,
+                    "ItemId": 4,
+                    "ItemType": 13
+                }
+            }
+        ],
+        "ParameterRewardInfo": null,
+        "ShopProductDefaultId": 0,
+        "DisplayValue": 500
+    },
+    {
+        "Id": 3,
+        "IsIgnore": null,
+        "Memo": "聖装鋼×1000",
+        "Value": 45,
+        "RewardType": 1,
+        "RewardItemList": [
+            {
+                "RarityFlags": 0,
+                "Item": {
+                    "ItemCount": 1000,
+                    "ItemId": 3,
+                    "ItemType": 13
+                }
+            }
+        ],
+        "ParameterRewardInfo": null,
+        "ShopProductDefaultId": 0,
+        "DisplayValue": 500
+    },
+    {
+        "Id": 4,
+        "IsIgnore": null,
+        "Memo": "ルンチケ×5",
+        "Value": 60,
+        "RewardType": 1,
+        "RewardItemList": [
+            {
+                "RarityFlags": 0,
+                "Item": {
+                    "ItemCount": 5,
+                    "ItemId": 4,
+                    "ItemType": 13
+                }
+            }
+        ],
+        "ParameterRewardInfo": null,
+        "ShopProductDefaultId": 0,
+        "DisplayValue": 500
+    },
+    {
+        "Id": 5,
+        "IsIgnore": null,
+        "Memo": "研磨チケ×3",
+        "Value": 75,
+        "RewardType": 1,
+        "RewardItemList": [
+            {
+                "RarityFlags": 0,
+                "Item": {
+                    "ItemCount": 3,
+                    "ItemId": 4,
+                    "ItemType": 55
+                }
+            }
+        ],
+        "ParameterRewardInfo": null,
+        "ShopProductDefaultId": 0,
+        "DisplayValue": 500
+    },
+    {
+        "Id": 6,
+        "IsIgnore": null,
+        "Memo": "聖装鋼×1000",
+        "Value": 90,
+        "RewardType": 1,
+        "RewardItemList": [
+            {
+                "RarityFlags": 0,
+                "Item": {
+                    "ItemCount": 1000,
+                    "ItemId": 3,
+                    "ItemType": 13
+                }
+            }
+        ],
+        "ParameterRewardInfo": null,
+        "ShopProductDefaultId": 0,
+        "DisplayValue": 500
+    },
+    {
+        "Id": 7,
+        "IsIgnore": null,
+        "Memo": "ルンチケ×5",
+        "Value": 105,
+        "RewardType": 1,
+        "RewardItemList": [
+            {
+                "RarityFlags": 0,
+                "Item": {
+                    "ItemCount": 5,
+                    "ItemId": 4,
+                    "ItemType": 13
+                }
+            }
+        ],
+        "ParameterRewardInfo": null,
+        "ShopProductDefaultId": 0,
+        "DisplayValue": 500
+    },
+    {
+        "Id": 8,
+        "IsIgnore": null,
+        "Memo": "聖装鋼×1000",
+        "Value": 120,
+        "RewardType": 1,
+        "RewardItemList": [
+            {
+                "RarityFlags": 0,
+                "Item": {
+                    "ItemCount": 1000,
+                    "ItemId": 3,
+                    "ItemType": 13
+                }
+            }
+        ],
+        "ParameterRewardInfo": null,
+        "ShopProductDefaultId": 0,
+        "DisplayValue": 500
+    },
+    {
+        "Id": 9,
+        "IsIgnore": null,
+        "Memo": "ショップ更新チケ×1",
+        "Value": 135,
+        "RewardType": 1,
+        "RewardItemList": [
+            {
+                "RarityFlags": 0,
+                "Item": {
+                    "ItemCount": 1,
+                    "ItemId": 5,
+                    "ItemType": 55
+                }
+            }
+        ],
+        "ParameterRewardInfo": null,
+        "ShopProductDefaultId": 0,
+        "DisplayValue": 500
+    },
+    {
+        "Id": 10,
+        "IsIgnore": null,
+        "Memo": "ルンチケ×10",
+        "Value": 150,
+        "RewardType": 1,
+        "RewardItemList": [
+            {
+                "RarityFlags": 0,
+                "Item": {
+                    "ItemCount": 10,
+                    "ItemId": 4,
+                    "ItemType": 13
+                }
+            }
+        ],
+        "ParameterRewardInfo": null,
+        "ShopProductDefaultId": 0,
+        "DisplayValue": 500
+    },
+    {
+        "Id": 11,
+        "IsIgnore": null,
+        "Memo": "バトルステータス：攻撃力3000 + パックA",
+        "Value": 200,
+        "RewardType": 2,
+        "RewardItemList": null,
+        "ParameterRewardInfo": {
+            "BaseParameterChangeInfos": null,
+            "BattleParameterChangeInfos": [
+                {
+                    "BattleParameterType": 2,
+                    "ChangeParameterType": 1,
+                    "Value": 3000.0
+                }
+            ]
+        },
+        "ShopProductDefaultId": 690,
+        "DisplayValue": 500
+    },
+    {
+        "Id": 12,
+        "IsIgnore": null,
+        "Memo": "高速バトルチケット×5",
+        "Value": 250,
+        "RewardType": 1,
+        "RewardItemList": [
+            {
+                "RarityFlags": 0,
+                "Item": {
+                    "ItemCount": 5,
+                    "ItemId": 2,
+                    "ItemType": 55
+                }
+            }
+        ],
+        "ParameterRewardInfo": null,
+        "ShopProductDefaultId": 0,
+        "DisplayValue": 500
+    },
+    {
+        "Id": 13,
+        "IsIgnore": null,
+        "Memo": "ルンチケ×10, 泉更新チケ×5, ショップ更新チケ×3",
+        "Value": 300,
+        "RewardType": 1,
+        "RewardItemList": [
+            {
+                "RarityFlags": 0,
+                "Item": {
+                    "ItemCount": 10,
+                    "ItemId": 4,
+                    "ItemType": 13
+                }
+            },
+            {
+                "RarityFlags": 0,
+                "Item": {
+                    "ItemCount": 5,
+                    "ItemId": 3,
+                    "ItemType": 55
+                }
+            },
+            {
+                "RarityFlags": 0,
+                "Item": {
+                    "ItemCount": 3,
+                    "ItemId": 5,
+                    "ItemType": 55
+                }
+            }
+        ],
+        "ParameterRewardInfo": null,
+        "ShopProductDefaultId": 0,
+        "DisplayValue": 500
+    },
+    {
+        "Id": 14,
+        "IsIgnore": null,
+        "Memo": "高速バトルチケット×5",
+        "Value": 350,
+        "RewardType": 1,
+        "RewardItemList": [
+            {
+                "RarityFlags": 0,
+                "Item": {
+                    "ItemCount": 5,
+                    "ItemId": 2,
+                    "ItemType": 55
+                }
+            }
+        ],
+        "ParameterRewardInfo": null,
+        "ShopProductDefaultId": 0,
+        "DisplayValue": 500
+    },
+    {
+        "Id": 15,
+        "IsIgnore": null,
+        "Memo": "LL枠+1",
+        "Value": 400,
+        "RewardType": 1,
+        "RewardItemList": [
+            {
+                "RarityFlags": 0,
+                "Item": {
+                    "ItemCount": 1,
+                    "ItemId": 101,
+                    "ItemType": 55
+                }
+            }
+        ],
+        "ParameterRewardInfo": null,
+        "ShopProductDefaultId": 0,
+        "DisplayValue": 1000
+    },
+    {
+        "Id": 16,
+        "IsIgnore": null,
+        "Memo": "ボスチケ×10, 塔チケ×10, 研磨チケ×5 + パックB",
+        "Value": 500,
+        "RewardType": 1,
+        "RewardItemList": [
+            {
+                "RarityFlags": 0,
+                "Item": {
+                    "ItemCount": 10,
+                    "ItemId": 1,
+                    "ItemType": 19
+                }
+            },
+            {
+                "RarityFlags": 0,
+                "Item": {
+                    "ItemCount": 10,
+                    "ItemId": 1,
+                    "ItemType": 20
+                }
+            },
+            {
+                "RarityFlags": 0,
+                "Item": {
+                    "ItemCount": 5,
+                    "ItemId": 4,
+                    "ItemType": 55
+                }
+            }
+        ],
+        "ParameterRewardInfo": null,
+        "ShopProductDefaultId": 691,
+        "DisplayValue": 1000
+    }
+]

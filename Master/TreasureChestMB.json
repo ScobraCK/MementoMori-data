@@ -3637,6 +3637,29 @@
         "StartTime": null
     },
     {
+        "Id": 160,
+        "IsIgnore": null,
+        "Memo": "星灯のチケットケース",
+        "BulkUseEnabled": false,
+        "ChestKeyItemId": 0,
+        "DescriptionKey": "[TreasureChestDescription160]",
+        "DisplayNameKey": "[TreasureChestDisplayName160]",
+        "IconId": 281,
+        "ItemRarityFlags": 64,
+        "MaxItemCount": 0,
+        "MinOpenCount": 1,
+        "NameKey": "[TreasureChestName160]",
+        "SecondaryFrameNum": 0,
+        "SecondaryFrameType": 0,
+        "SortOrder": 0,
+        "TreasureChestItemIdList": [
+            163
+        ],
+        "TreasureChestLotteryType": 3,
+        "EndTime": null,
+        "StartTime": null
+    },
+    {
         "Id": 999,
         "IsIgnore": null,
         "Memo": "運命ガチャ毎回報酬（潜在宝珠50＋精錬水50）、本番データ（削除禁止）",

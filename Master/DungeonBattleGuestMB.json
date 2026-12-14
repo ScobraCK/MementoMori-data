@@ -976,9 +976,9 @@
         "IsIgnore": null,
         "Memo": "カーミラ",
         "CharacterId": 125,
-        "IsPickup": true,
-        "EndTimeFixJST": "2026-12-07 14:29:59",
-        "StartTimeFixJST": "2026-11-24 14:30:00"
+        "IsPickup": false,
+        "EndTimeFixJST": "2100-12-31 23:59:59",
+        "StartTimeFixJST": "2100-12-31 23:59:59"
     },
     {
         "Id": 110,
@@ -994,9 +994,9 @@
         "IsIgnore": null,
         "Memo": "リーベ",
         "CharacterId": 102,
-        "IsPickup": false,
-        "EndTimeFixJST": "2100-12-31 23:59:59",
-        "StartTimeFixJST": "2100-12-31 23:59:59"
+        "IsPickup": true,
+        "EndTimeFixJST": "2026-12-28 14:29:59",
+        "StartTimeFixJST": "2026-12-14 14:30:00"
     },
     {
         "Id": 112,
@@ -1249,5 +1249,14 @@
         "IsPickup": true,
         "EndTimeFixJST": "2026-12-25 14:29:59",
         "StartTimeFixJST": "2026-11-30 14:30:00"
+    },
+    {
+        "Id": 140,
+        "IsIgnore": null,
+        "Memo": "冬ルスティカ",
+        "CharacterId": 159,
+        "IsPickup": true,
+        "EndTimeFixJST": "2027-01-06 14:29:59",
+        "StartTimeFixJST": "2026-12-14 14:30:00"
     }
 ]
