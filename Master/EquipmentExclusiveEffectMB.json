@@ -16346,5 +16346,138 @@
             }
         ],
         "CharacterId": 159
+    },
+    {
+        "Id": 757,
+        "IsIgnore": null,
+        "Memo": "エヌマ＆エリシュSSR180",
+        "BaseParameterChangeInfoList": null,
+        "BattleParameterChangeInfoList": [
+            {
+                "BattleParameterType": 2,
+                "ChangeParameterType": 2,
+                "Value": 1200.0
+            }
+        ],
+        "CharacterId": 160
+    },
+    {
+        "Id": 758,
+        "IsIgnore": null,
+        "Memo": "エヌマ＆エリシュSSR200",
+        "BaseParameterChangeInfoList": null,
+        "BattleParameterChangeInfoList": [
+            {
+                "BattleParameterType": 2,
+                "ChangeParameterType": 2,
+                "Value": 1300.0
+            },
+            {
+                "BattleParameterType": 14,
+                "ChangeParameterType": 1,
+                "Value": 5000.0
+            }
+        ],
+        "CharacterId": 160
+    },
+    {
+        "Id": 759,
+        "IsIgnore": null,
+        "Memo": "エヌマ＆エリシュSSR220",
+        "BaseParameterChangeInfoList": [
+            {
+                "BaseParameterType": 3,
+                "ChangeParameterType": 2,
+                "Value": 650.0
+            }
+        ],
+        "BattleParameterChangeInfoList": [
+            {
+                "BattleParameterType": 2,
+                "ChangeParameterType": 2,
+                "Value": 1400.0
+            },
+            {
+                "BattleParameterType": 14,
+                "ChangeParameterType": 1,
+                "Value": 5500.0
+            }
+        ],
+        "CharacterId": 160
+    },
+    {
+        "Id": 760,
+        "IsIgnore": null,
+        "Memo": "エヌマ＆エリシュSSR240",
+        "BaseParameterChangeInfoList": [
+            {
+                "BaseParameterType": 3,
+                "ChangeParameterType": 2,
+                "Value": 700.0
+            }
+        ],
+        "BattleParameterChangeInfoList": [
+            {
+                "BattleParameterType": 2,
+                "ChangeParameterType": 2,
+                "Value": 1500.0
+            },
+            {
+                "BattleParameterType": 14,
+                "ChangeParameterType": 1,
+                "Value": 6000.0
+            }
+        ],
+        "CharacterId": 160
+    },
+    {
+        "Id": 761,
+        "IsIgnore": null,
+        "Memo": "エヌマ＆エリシュUR",
+        "BaseParameterChangeInfoList": [
+            {
+                "BaseParameterType": 3,
+                "ChangeParameterType": 2,
+                "Value": 750.0
+            }
+        ],
+        "BattleParameterChangeInfoList": [
+            {
+                "BattleParameterType": 2,
+                "ChangeParameterType": 2,
+                "Value": 1600.0
+            },
+            {
+                "BattleParameterType": 14,
+                "ChangeParameterType": 1,
+                "Value": 6500.0
+            }
+        ],
+        "CharacterId": 160
+    },
+    {
+        "Id": 762,
+        "IsIgnore": null,
+        "Memo": "エヌマ＆エリシュLR",
+        "BaseParameterChangeInfoList": [
+            {
+                "BaseParameterType": 3,
+                "ChangeParameterType": 2,
+                "Value": 800.0
+            }
+        ],
+        "BattleParameterChangeInfoList": [
+            {
+                "BattleParameterType": 2,
+                "ChangeParameterType": 2,
+                "Value": 1800.0
+            },
+            {
+                "BattleParameterType": 14,
+                "ChangeParameterType": 1,
+                "Value": 7000.0
+            }
+        ],
+        "CharacterId": 160
     }
 ]

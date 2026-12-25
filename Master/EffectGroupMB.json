@@ -35546,7 +35546,7 @@
         "IconType": 1,
         "NameKey": "[EffectGroupName16000100401]",
         "IsHide": false,
-        "IsTurnHide": false,
+        "IsTurnHide": true,
         "EffectGroupInfoList": [
             {
                 "EffectGroupId": 16000140401,
@@ -35573,7 +35573,7 @@
         "IconType": 1,
         "NameKey": "[EffectGroupName16000100402]",
         "IsHide": false,
-        "IsTurnHide": false,
+        "IsTurnHide": true,
         "EffectGroupInfoList": [
             {
                 "EffectGroupId": 16000140402,
@@ -35618,6 +35618,20 @@
         "EffectGroupInfoList": null
     },
     {
+        "Id": 16000100407,
+        "IsIgnore": null,
+        "Memo": "*魔法攻撃前の生存敵が1体であることを識別する。",
+        "CasterIconId": 160,
+        "CasterIconType": 1,
+        "DescriptionKey": "[EffectGroupDescription16000100407]",
+        "IconId": 160001,
+        "IconType": 1,
+        "NameKey": "[EffectGroupName16000100407]",
+        "IsHide": true,
+        "IsTurnHide": true,
+        "EffectGroupInfoList": null
+    },
+    {
         "Id": 16000120401,
         "IsIgnore": null,
         "Memo": "[共鳴] 付与時の防御力が最も低い味方1体が受けたダメージの40%を自身も受ける（解除不可）。",
@@ -35628,7 +35642,7 @@
         "IconType": 1,
         "NameKey": "[EffectGroupName16000120401]",
         "IsHide": false,
-        "IsTurnHide": false,
+        "IsTurnHide": true,
         "EffectGroupInfoList": [
             {
                 "EffectGroupId": 16000140401,
@@ -35655,7 +35669,7 @@
         "IconType": 1,
         "NameKey": "[EffectGroupName16000120402]",
         "IsHide": false,
-        "IsTurnHide": false,
+        "IsTurnHide": true,
         "EffectGroupInfoList": [
             {
                 "EffectGroupId": 16000140402,
@@ -35682,7 +35696,7 @@
         "IconType": 1,
         "NameKey": "[EffectGroupName16000140401]",
         "IsHide": false,
-        "IsTurnHide": false,
+        "IsTurnHide": true,
         "EffectGroupInfoList": [
             {
                 "EffectGroupId": 16000140401,
@@ -35709,7 +35723,7 @@
         "IconType": 1,
         "NameKey": "[EffectGroupName16000140402]",
         "IsHide": false,
-        "IsTurnHide": false,
+        "IsTurnHide": true,
         "EffectGroupInfoList": [
             {
                 "EffectGroupId": 16000140402,
@@ -96823,7 +96837,7 @@
         "IconType": 1,
         "NameKey": "[EffectGroupName16000100401]",
         "IsHide": false,
-        "IsTurnHide": false,
+        "IsTurnHide": true,
         "EffectGroupInfoList": [
             {
                 "EffectGroupId": 550416000140401,
@@ -96850,7 +96864,7 @@
         "IconType": 1,
         "NameKey": "[EffectGroupName16000100402]",
         "IsHide": false,
-        "IsTurnHide": false,
+        "IsTurnHide": true,
         "EffectGroupInfoList": [
             {
                 "EffectGroupId": 550416000140402,
@@ -96895,6 +96909,20 @@
         "EffectGroupInfoList": null
     },
     {
+        "Id": 550416000100407,
+        "IsIgnore": null,
+        "Memo": "*魔法攻撃前の生存敵が1体であることを識別する。",
+        "CasterIconId": 160,
+        "CasterIconType": 1,
+        "DescriptionKey": "[EffectGroupDescription16000100407]",
+        "IconId": 160001,
+        "IconType": 1,
+        "NameKey": "[EffectGroupName16000100407]",
+        "IsHide": true,
+        "IsTurnHide": true,
+        "EffectGroupInfoList": null
+    },
+    {
         "Id": 550416000120401,
         "IsIgnore": null,
         "Memo": "[共鳴] 付与時の防御力が最も低い味方1体が受けたダメージの40%を自身も受ける（解除不可）。",
@@ -96905,7 +96933,7 @@
         "IconType": 1,
         "NameKey": "[EffectGroupName16000120401]",
         "IsHide": false,
-        "IsTurnHide": false,
+        "IsTurnHide": true,
         "EffectGroupInfoList": [
             {
                 "EffectGroupId": 550416000140401,
@@ -96932,7 +96960,7 @@
         "IconType": 1,
         "NameKey": "[EffectGroupName16000120402]",
         "IsHide": false,
-        "IsTurnHide": false,
+        "IsTurnHide": true,
         "EffectGroupInfoList": [
             {
                 "EffectGroupId": 550416000140402,
@@ -96959,7 +96987,7 @@
         "IconType": 1,
         "NameKey": "[EffectGroupName16000140401]",
         "IsHide": false,
-        "IsTurnHide": false,
+        "IsTurnHide": true,
         "EffectGroupInfoList": [
             {
                 "EffectGroupId": 550416000140401,
@@ -96986,7 +97014,7 @@
         "IconType": 1,
         "NameKey": "[EffectGroupName16000140402]",
         "IsHide": false,
-        "IsTurnHide": false,
+        "IsTurnHide": true,
         "EffectGroupInfoList": [
             {
                 "EffectGroupId": 550416000140402,
@@ -97026,6 +97054,20 @@
         "IconId": 160003,
         "IconType": 1,
         "NameKey": "[EffectGroupName16000300101]",
+        "IsHide": true,
+        "IsTurnHide": true,
+        "EffectGroupInfoList": null
+    },
+    {
+        "Id": 550416000300201,
+        "IsIgnore": null,
+        "Memo": "*自身が戦闘不能になったとき、スキル1で付与した共鳴を解除する。",
+        "CasterIconId": 160,
+        "CasterIconType": 1,
+        "DescriptionKey": "[EffectGroupDescription16000100101]",
+        "IconId": 160003,
+        "IconType": 1,
+        "NameKey": "[EffectGroupName16000100101]",
         "IsHide": true,
         "IsTurnHide": true,
         "EffectGroupInfoList": null

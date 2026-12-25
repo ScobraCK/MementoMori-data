@@ -859,9 +859,9 @@
         "IsIgnore": null,
         "Memo": "春シズ",
         "CharacterId": 112,
-        "IsPickup": false,
-        "EndTimeFixJST": "2100-12-31 23:59:59",
-        "StartTimeFixJST": "2100-12-31 23:59:59"
+        "IsPickup": true,
+        "EndTimeFixJST": "2027-01-14 14:29:59",
+        "StartTimeFixJST": "2026-12-28 14:30:00"
     },
     {
         "Id": 97,
@@ -1030,18 +1030,18 @@
         "IsIgnore": null,
         "Memo": "冬マーリン",
         "CharacterId": 131,
-        "IsPickup": true,
-        "EndTimeFixJST": "2026-12-21 14:29:59",
-        "StartTimeFixJST": "2026-12-07 14:30:00"
+        "IsPickup": false,
+        "EndTimeFixJST": "2100-12-31 23:59:59",
+        "StartTimeFixJST": "2100-12-31 23:59:59"
     },
     {
         "Id": 116,
         "IsIgnore": null,
         "Memo": "冬ステラ",
         "CharacterId": 132,
-        "IsPickup": true,
-        "EndTimeFixJST": "2026-12-21 14:29:59",
-        "StartTimeFixJST": "2026-12-07 14:30:00"
+        "IsPickup": false,
+        "EndTimeFixJST": "2100-12-31 23:59:59",
+        "StartTimeFixJST": "2100-12-31 23:59:59"
     },
     {
         "Id": 117,
@@ -1258,5 +1258,14 @@
         "IsPickup": true,
         "EndTimeFixJST": "2027-01-06 14:29:59",
         "StartTimeFixJST": "2026-12-14 14:30:00"
+    },
+    {
+        "Id": 141,
+        "IsIgnore": null,
+        "Memo": "エヌマ&エリシュ",
+        "CharacterId": 160,
+        "IsPickup": true,
+        "EndTimeFixJST": "2027-01-14 14:29:59",
+        "StartTimeFixJST": "2026-12-25 14:30:00"
     }
 ]
